@@ -1,4 +1,4 @@
-This is a list of files that `ff` can detect and likely output very little information about. Files with more information are available on [this page]().
+This is a list of files that `ff` can detect and likely output very little information about. Files with more information are available on [this page](File Information Details).
 
 I was a little too lazy to categorize them.
 
