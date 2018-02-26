@@ -1,4 +1,4 @@
-This is a list of files that `ff` can detect and likely output very little information about. Files with more information are available on [File Information Details](this page) .
+This is a list of files that `ff` can detect and likely output very little information about. Files with more information are available on the [File Information Details](https://github.com/dd86k/ff/wiki/File-Information-Details) page.
 
 I was a little too lazy to categorize them.
 
