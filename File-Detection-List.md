@@ -1,0 +1,116 @@
+This is a list of files that `ff` can detect and likely output very little information about. Files with more information are available on [this page]().
+
+I was a little too lazy to categorize them.
+
+- 3rd Generation Partnership Project video (3gp)
+- 7-Zip archive (7z)
+- Advanced Systems audio (ASF, WMA, WMV)
+- Amiga Contiguous image
+- Amiga Fantavision video
+- Apple disk
+- Apple Lossless audio (m4a)
+- Audio Interchange File audio (AIFF)
+- Audio Video Interface video (avi)
+- Better Portable Graphics image
+- Bitmap image (bmp)
+- Bzip2 archive
+- Canon RAW Format Version 2 image (TIFF)
+- Compound File Binary document
+- COW vdisk
+- Dalvik executable
+- Debian package
+- DER X.509 certificate
+- DjVu document
+- DVD Video Movie File or DVD (MPEG-2) video
+- ELF executable
+- eXtensible archive (xar)
+- FLAC audio
+- FLIF image
+- Google Chrome extension or packaged app (CRX)
+- GTA Text (GTA2+)
+- GTA Text 2
+- GZIP archive (gz)
+- Icon, ICO format
+- IFF 8-Bit voice
+- IFF Animated image
+- IFF CEL animation
+- IFF Facsimile image
+- IFF Formatted text
+- IFF Interleaved Bitmap image
+- IFF Musical Score
+- IFF Simple Musical Score
+- IFF YUV image
+- IMG archive
+- InstallShield CAB archive
+- ISO Base Media (MPEG-4) v1 video
+- ISO-9660 archive
+- Joint Photographic Experts Group image
+- Kodak Cineon image (DPX)
+- LE/LX executable
+- Lempel-Ziv-Welch archive (RAR/ZIP)
+- Lepton-compressed JPEG image (LEP)
+- LZ4 archive (lz4)
+- LZH archive (RAR/ZIP)
+- LZIP archive
+- Mach-O executable
+- Matroska video (mkv, webm)
+- Microsoft Access 2007 database
+- Microsoft Access database
+- Microsoft Cabinet archive
+- Microsoft Excel BIFF spreadsheet
+- Microsoft Money
+- Microsoft Shortcut link
+- Microsoft System Deployment disk
+- Microsoft VHD vdisk
+- MIDI tracks
+- MPEG video
+- MPEG-2 Audio Layer III (MP3) audio
+- MPEG-2 Audio Layer III (MP3)+ID3v2 audio
+- MPEG-4 video
+- MPEG-4/QuickTime video
+- MS-DOS executable
+- MS-DOS KWAJ archive
+- MS-DOS SZDD archive
+- MS-SQL database
+- MySQL FORM
+- NE executable
+- Nintendo Entertainment System ROM (NES)
+- Nintendo Sound audio
+- Ogg audio
+- OpenEXR image
+- Oracle VDI vdisk
+- Palm Database
+- Palm Desktop database (Access)
+- PDF document
+- PE32 executable
+- Photoshop image
+- PKWare ZIP
+- Portable Network Graphics image
+- PostScript document
+- PST archive
+- QCOW2 vdisk
+- QED vdisk
+- QuickTime video
+- RAR archive
+- Rob Northen Compressed archive
+- Roxio Toast disc or DMG (toast or dmg)
+- RPF archive
+- RPM package
+- SMPTE DPX image
+- SNES sound (SPC2)
+- Tagged Image File Format image
+- Tagged Image File Format image (TIFF)
+- Tar archive
+- TrueType font
+- Truevision Targa Graphic image
+- USMT, Windows Files And Settings Transfer Repository
+- UTF-16+BOM text
+- UTF-32+BOM text
+- UTF-8+BOM text
+- Various JPEG-2000 image formats
+- VMWare VMDK vdisk
+- WAD file
+- WAVE audio
+- WebAssembly blobs
+- Windows Update Binary Delta Compression data
+- WOFF font
